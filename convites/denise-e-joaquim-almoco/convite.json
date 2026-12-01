@@ -32,7 +32,7 @@
     "versiculoRef": "Isaías 41:20",
     "bencao": "Com a bênção de Deus e dos seus pais:",
     "convidam": "Convidam para o almoço de domingo:",
-    "localizacao": "IMAP - Instituto de Formação de Professores da Matola"
+    "localizacao": "Elonaty Pool e Eventos, Matola"
   },
 
   "pais": [
@@ -43,16 +43,16 @@
   "locais": [
     {
       "rotulo": "Almoço de domingo",
-      "nome": "IMAP - Instituto de Formação de Professores da Matola",
+      "nome": "Elonaty Pool e Eventos",
       "morada": ["Matola"],
-      "mapa": "https://maps.app.goo.gl/FRB9t1eeH15zV3Jx6",
-      "iframe": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3588.665324391262!2d32.4529052!3d-25.9500861!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1ee68f57d3bf647b%3A0x58ba11356ed7810d!2sInstituto%20de%20Forma%C3%A7%C3%A3o%20de%20Professores%20de%20Matola!5e0!3m2!1sen!2smz",
+      "mapa": "https://maps.app.goo.gl/AHwKrgun8byt4BRn8",
+      "iframe": "https://maps.google.com/maps?q=-25.940148,32.468637&z=17&hl=pt&output=embed",
       "imagem": "mesa"
     }
   ],
 
   "programa": [
-    { "hora": "14:00", "icone": "talheres", "titulo": "Almoço de Domingo", "descricao": "IMAP - Matola" }
+    { "hora": "14:00", "icone": "talheres", "titulo": "Almoço de Domingo", "descricao": "Elonaty Pool e Eventos - Matola" }
   ],
 
   "musica": { "youtube": "lY5V4hSLWY8", "inicio": 0, "volume": 60 },
